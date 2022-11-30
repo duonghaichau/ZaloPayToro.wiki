@@ -4,5 +4,7 @@ Welcome to the ZaloPayToro wiki!
 ![attention](https://user-images.githubusercontent.com/59863242/204815486-c7affe33-5308-42e1-a23d-93f82143e478.png)
 ![ok](https://user-images.githubusercontent.com/59863242/204815631-c523f6f9-62e2-44ba-a214-5744b505e84d.png)
 ![good](https://user-images.githubusercontent.com/59863242/204815651-2aae0481-970d-4b2b-bf8d-3b0b418cc8cf.png)
+![Toro20](https://user-images.githubusercontent.com/59863242/204816297-6d49e11a-4ffb-4bb5-9653-e2bbbcbbe247.png)
+
 
 
